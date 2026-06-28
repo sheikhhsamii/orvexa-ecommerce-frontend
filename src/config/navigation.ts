@@ -8,6 +8,6 @@ export type NavigationItem = {
 export const NAVIGATION_ITEMS: NavigationItem[] = [
     { label: "Home", href: ROUTES.HOME },
     { label: "About", href: ROUTES.ABOUT },
-    { label: "Shop", href: ROUTES.SHOP },
+    { label: "Products", href: ROUTES.PRODUCTS },
     { label: "Contact", href: ROUTES.CONTACT },
 ];
