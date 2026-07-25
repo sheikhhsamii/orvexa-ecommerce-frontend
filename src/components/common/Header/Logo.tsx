@@ -1,15 +1,16 @@
 import Link from "next/link";
 
+import { BrandLogo } from "@/src/components/common/Brand/BrandLogo";
 import { ROUTES } from "@/src/constants/routes";
 
 export function Logo() {
   return (
     <Link
       href={ROUTES.HOME}
-      className="text-2xl font-extrabold tracking-tight text-foreground"
+      className="transition-opacity hover:opacity-80"
       aria-label="Orvexa home"
     >
-      Orvexa
+      <BrandLogo />
     </Link>
   );
 }

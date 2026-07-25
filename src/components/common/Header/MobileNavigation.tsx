@@ -14,7 +14,7 @@ export function MobileNavigation({ isOpen, onClose }: MobileNavigationProps) {
   if (!isOpen) return null;
 
   return (
-    <div className="border-t bg-background px-4 py-5 shadow-lg md:hidden">
+    <div className="border-t bg-background px-4 py-5 shadow-lg lg:hidden">
       <SearchBar />
 
       <nav className="mt-5 flex flex-col gap-4" aria-label="Mobile navigation">

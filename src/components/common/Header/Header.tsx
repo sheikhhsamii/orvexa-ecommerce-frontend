@@ -31,7 +31,7 @@ export function Header() {
         <button
           type="button"
           onClick={handleToggleMenu}
-          className="inline-flex items-center justify-center rounded-md p-2 transition hover:bg-muted md:hidden"
+          className="inline-flex items-center justify-center rounded-md p-2 transition hover:bg-muted lg:hidden"
           aria-label="Toggle navigation menu"
           aria-expanded={isMobileMenuOpen}
         >

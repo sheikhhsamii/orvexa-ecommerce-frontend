@@ -1,7 +1,5 @@
-import React from "react";
+import { WishlistContent } from "@/src/components/common/Wishlist/WishlistContent";
 
-const Wishlist = () => {
-  return <div>Wishlist</div>;
-};
-
-export default Wishlist;
+export default function Wishlist() {
+  return <WishlistContent />;
+}

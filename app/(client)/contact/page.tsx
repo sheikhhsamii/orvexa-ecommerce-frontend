@@ -1,7 +1,19 @@
-import React from "react";
+import {
+  ContactArea,
+  ContactFaqs,
+  ContactHero,
+  ContactTrustAndApp,
+  SupportTopics,
+} from "@/src/components/contact/components/ContactPageSections";
 
-const Contact = () => {
-  return <div>Contact</div>;
-};
-
-export default Contact;
+export default function Contact() {
+  return (
+    <>
+      <ContactHero />
+      <SupportTopics />
+      <ContactArea />
+      <ContactFaqs />
+      <ContactTrustAndApp />
+    </>
+  );
+}

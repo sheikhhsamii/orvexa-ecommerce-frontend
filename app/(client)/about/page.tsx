@@ -1,7 +1,11 @@
-import React from "react";
+import { AboutContent } from "@/src/components/common/About/AboutContent";
+import { AboutHero } from "@/src/components/common/About/AboutHero";
 
-const About = () => {
-  return <div>About</div>;
-};
-
-export default About;
+export default function About() {
+  return (
+    <>
+      <AboutHero />
+      <AboutContent />
+    </>
+  );
+}
