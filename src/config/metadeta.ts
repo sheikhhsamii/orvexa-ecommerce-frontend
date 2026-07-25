@@ -69,11 +69,6 @@ export const pageMetadata = {
       "Browse our curated collection of premium products across multiple categories.",
   },
 
-  categories: {
-    title: "Categories",
-    description:
-      "Explore products by category and discover what Orvexa has to offer.",
-  },
 
   cart: {
     title: "Shopping Cart",
